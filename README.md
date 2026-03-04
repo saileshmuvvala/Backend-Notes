@@ -11,7 +11,7 @@ It provides APIs to create, read, update, and delete notes stored in a MongoDB d
 
 Clone the repository
 
-git clone https://github.com/saileshmuvvala/notes-backend.git
+git clone https://github.com/saileshmuvvala/Backend-Notes.git
 
 Navigate to the project folder and install dependencies
 
